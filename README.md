@@ -11,16 +11,18 @@ Entra ID.<br />
 - Windows 11
 <h2>Audit Logs </h2>
 <p>
-<img width="1914" height="869" alt="image"
-src="https://github.com/user-attachments/assets/4c447cef-3001-4f61-9ffd-e24ca4af592d" />
+<img width="1480" height="800" alt="Audit Logs - Chris Walker"
+src="https://github.com/user-attachments/assets/a725f449-0303-4670-bde4-cc0d2783af0a" />
+
 </p>
 <p>
 Audit Logs of user Chris Walker.
 </p>
 <br />
 <p>
-<img width="1919" height="835" alt="image"
-src="https://github.com/user-attachments/assets/b63402b9-c8c4-4115-92e7-9c9768dadc53" />
+<img width="1485" height="586" alt="Audit Logs - Jordan Lee" 
+src="https://github.com/user-attachments/assets/c7fadbc8-d6c2-41c1-97fa-0b5a901908f2" />
+
 </p>
 <p>
 Audit Logs of user Jordan Lee.
